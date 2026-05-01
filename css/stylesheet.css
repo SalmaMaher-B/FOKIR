@@ -1,0 +1,352 @@
+/* nav section */
+.txt-color{
+    color: white;
+    transition: all 0.5s ease-out;
+}
+.txt-color:hover{
+    color: #FF305B;
+}
+.fokirlogo{
+    color: #FF305B;
+    font-weight: 800;
+    font-size: 30px;
+}
+#navBar .container #navbarSupportedContent .home-color{
+    color: #FF305B;
+}
+#navBar .container #navbarSupportedContent .home-color:hover{
+    color: #FF305B;
+}
+/* end of nav section */
+/* hero section */
+.hero-backg{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.681)), url("../img/slider-02.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.h1Size{
+    font-size: 50px;
+    font-weight: 800;
+    color: #FF305B;
+
+}
+.cursorTxt{
+    position: relative; 
+    left: -8px;
+    height: 90px;
+    animation: cursorTxtAni 1s ease-in infinite alternate;
+}
+@keyframes cursorTxtAni{
+    0%{
+        left:-4px;
+    }
+    25%{
+        left: 35px;
+    }
+    50% {
+        left:45px;
+    }
+    70%{
+        left: 60px;
+    }
+    100%{
+        left:80px;
+    }
+} 
+.animatedCursor{
+    top: 6px;
+    right: -5px;
+    font-size: 45px;
+    /* animation: cursorAnimation 1s ease-in infinite alternate; */
+}
+/* @keyframes cursorAnimation{
+    0%{
+        right:-4px;
+    }
+    25%{
+        right:35px;
+    }
+    50% {
+        right:45px;
+    }
+    70%{
+        right: 60px;
+    }
+    100%{
+        right:90px;
+    }
+}  */
+/* end of hero section */
+/* about section */
+.h2span{
+    color: #FF305B;
+}
+.imgcontainer{
+    position: relative;
+    border: 5px solid black;
+    width: 400px;
+    margin: 100px;
+   
+}
+.imgcontainer .x {
+    position: relative;/*بتحافظ ع مكانها و تتحرك بالنسبة لنفسها */
+    top: 40px;
+    left: 40px;
+}
+.imgshrnkgrw{
+    background-color: #474747;
+    transition: all 0.5s ease;
+    opacity: 0;
+    left: 0%;
+
+    top: 100%;
+    position: absolute;
+    height: 390px;
+    width: 390px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.imgcontainer:hover .imgshrnkgrw{
+    opacity: 0.85;
+    top: 0px;
+    left:0px;
+}
+ .socialicons{
+    transition: all 0.2s ease;
+    color: white;
+    margin: 20px;
+    
+}
+ .socialicons:hover{
+    color: #FF305B;
+}
+/* .parentofimg {
+    position: relative; 
+    overflow: hidden;
+}
+.parentofimg img {
+    display: block; 
+    width: 100%;
+}
+.imgContent {
+    background-color: #505050;
+    transition: all 0.5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+.aboutbtnColor{
+    background-color: #FF305B;
+    color: white;
+    border-color: transparent;
+    transition: all 1s;
+
+}
+.aboutbtnColor:hover{
+    background-color: red;
+}
+/* end of about section */
+/* list section */
+#listsec,#siteinfo{
+    background-color: #F1F1F1;
+}
+.listIcon{
+    font-size: 30px;
+    margin: 10px;
+    color: #FF305B;
+}
+.h3Size{
+    font-size: 20px;
+    font-weight: 700;
+}
+.icons{
+    color: #FF305B;
+    font-size: 50px;
+}
+.linediv{
+    background-color: #FF305B;
+    height: 1px;
+    width: 160px;
+    margin: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.linediv::before{
+    content: ' ';
+    background-color: #FF305B;
+    height: 1px;
+    width: 100px;
+    display: block;
+    position: absolute;
+    bottom: 7px;
+}
+.linediv::after{
+    content: ' ';
+    background-color: #FF305B;
+    height: 1px;
+    width: 100px;
+    display: block;
+    position: absolute;
+    top: 7px;
+}
+.cardHover{
+    transition: all 0.3s ease-out;
+}
+.cardHover:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: rgb(255, 255, 255);
+}
+/* end of list section */
+/* portfolio section */
+#portfoliosec .nav-link.portfolionav{
+    color: black;
+}
+#portfoliosec .nav-link.portfolionav.active {
+    color: #FF305B;
+}
+#portfoliosec .nav-link.portfolionav:hover {
+    color: #FF305B;
+}
+.photowidth{
+    width: 100%;
+}
+.parentofimg {
+    position: relative; 
+    overflow: hidden;
+}
+.parentofimg img {
+    display: block; 
+    width: 100%;
+}
+.imgContent {
+    background-color: #505050;
+    transition: all 0.5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imgContent span {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    font-size: 24px;
+}
+.imgContent span i{
+    color: #FF305B; 
+}
+#portfoliosec .parentofimg:hover .imgContent {
+    opacity: 0.5;
+}
+/* end of portfolio section*/
+/* feedbacks */
+/* Latest News section */
+#feedbacks{
+    background-color: white;
+}
+.cardBackg{
+    /* background-color: #F1F1F1; */
+    background: linear-gradient(130deg, #FF305B 20%, #F1F1F1 0%);
+}
+.cardcontent{
+    color:#505050 ;
+    line-height: 35px;
+    
+}
+.lrnmorhvr{
+    transition: all 0.5s;
+    position: inline-block;
+}
+.lrnmorhvr i{
+    transition: all 0.5s;
+    margin-left: 5px;
+}
+.lrnmorhvr:hover i{
+    transform: translateX(150px);
+    color: #d33f3f;
+}
+.lrnmorhvr:hover{
+    color: #d33f3f;
+}
+#feedbacks .carousel-indicators [data-bs-target] {
+    /* margin-block: 20px; */
+    width: 16px;         
+    height: 9px;
+    border-radius: 40%;  
+    background-color: #FF305B; 
+    border: 2px solid #FF305B;
+    opacity: 1;         
+    box-sizing: content-box; 
+}
+#feedbacks .carousel-indicators .active {
+    background-color: transparent ; 
+    border: 2px solid #FF305B; 
+    transform: scale(1.2); 
+    width: 9px;
+    border-radius: 50%;
+}
+/* end of feedbacks */
+/* our blog */
+#ourblog{
+    background-color: #F1F1F1;
+}
+.blogcover{
+    background-color: white;
+}
+/* end of our blog */
+/* contact section */
+.contactform{
+    width: 1000px;
+}
+.contactbtnColor{
+    position: relative;
+    right: 180px;
+    background-color: #FF305B;
+    color: white;
+    border-color: transparent;
+    transition: all 1s;
+
+}
+.contactbtnColor:hover{
+    background-color: red;
+}
+/* end of contact section */
+/* footer */
+#fokirfooter{
+    background-color: #333333;
+}
+#fokirfooter .anchors ul a {
+    transition: all 0.2s ease;
+    color: white;
+    margin: 10px;
+}
+#fokirfooter .anchors ul a:hover{
+    color: #FF305B;
+}
+#fokirfooter .content p a{
+    color: #FF305B;
+}
+#fokirfooter .content {
+    color: white;
+}
+#fokirfooter .content p a:hover{
+    text-decoration: underline;
+}
+/* end of footer */
